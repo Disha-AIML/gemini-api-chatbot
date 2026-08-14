@@ -1,32 +1,28 @@
-# Gemini AI Chatbot
+# Gemini AI Chatbot 🤖
 
-A simple AI chatbot built using Python and Google's Gemini API.
+A Python-based AI chatbot built using Google's Gemini API. This project demonstrates how to integrate a Generative AI model into a simple command-line chatbot.
 
-## Features
+## 🚀 Features
 
-- Conversational interaction
-- Uses Google Gemini API
-- Environment variables for API key security
-- Command-line interface
+- 💬 Conversational interaction
+- 🤖 Powered by Google's Gemini API
+- 🔐 API key stored securely using environment variables
+- 💻 Command-line interface
+- 🐍 Built with Python
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Google Gemini API
+- Google GenAI SDK
 - python-dotenv
 
-## How to Run
+## 📂 Project Structure
 
-1. Clone the repository.
-2. Create a `.env` file.
-3. Add your Gemini API key:
-
-GEMINI_API_KEY=your_api_key_here
-
-4. Install dependencies:
-
-pip install -r requirements.txt
-
-5. Run the chatbot:
-
-python chatbot.py
+```text
+gemini-api-chatbot/
+│
+├── chatbot.py
+├── requirements.txt
+├── .gitignore
+└── README.md
